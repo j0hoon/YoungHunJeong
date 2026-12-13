@@ -116,13 +116,28 @@ export function PreprintView({ paper, lang, onBack }: PreprintViewProps) {
               key={fig.src}
               className="rounded-xl border border-gray-200 bg-gray-50 p-4 dark:border-gray-800 dark:bg-gray-900/60"
             >
-              <div className="flex justify-center rounded-lg bg-white p-3">
-                <img
-                  src={`${base}${fig.src}`}
-                  alt={fig.alt}
-                  className="max-h-[420px] w-auto max-w-full object-contain"
-                />
-              </div>
+              {fig.secondarySrc ? (
+                <div className="grid grid-cols-1 items-center gap-4 rounded-lg bg-white p-4 sm:grid-cols-[2fr_3fr]">
+                  <img
+                    src={`${base}${fig.src}`}
+                    alt={fig.alt}
+                    className="mx-auto max-h-[260px] w-auto max-w-full object-contain"
+                  />
+                  <img
+                    src={`${base}${fig.secondarySrc}`}
+                    alt={fig.secondaryAlt ?? fig.alt}
+                    className="mx-auto max-h-[380px] w-auto max-w-full object-contain"
+                  />
+                </div>
+              ) : (
+                <div className="flex justify-center rounded-lg bg-white p-3">
+                  <img
+                    src={`${base}${fig.src}`}
+                    alt={fig.alt}
+                    className="max-h-[420px] w-auto max-w-full object-contain"
+                  />
+                </div>
+              )}
               <figcaption className="mt-3 text-sm leading-relaxed text-gray-600 dark:text-gray-400">
                 {fig.caption[lang]}
               </figcaption>

@@ -13,6 +13,8 @@ export interface NewsItem {
 export interface PaperFigure {
   src: string
   alt: string
+  secondarySrc?: string
+  secondaryAlt?: string
   caption: BiText
 }
 
@@ -231,11 +233,13 @@ export const PUBLICATIONS: Publication[] = [
           },
         },
         {
-          src: 'assets/figures/acl-dataset-dist.png',
-          alt: 'Collision Mode Dataset Distribution',
+          src: 'assets/figures/collision-mode-def.png',
+          alt: 'Collision Mode impact zone definition on ego vehicle',
+          secondarySrc: 'assets/figures/acl-dataset-dist.png',
+          secondaryAlt: 'Collision Mode Dataset Distribution',
           caption: {
-            en: 'Fig. 3. Dataset distribution across collision mode ground-truth categories and iterative training stages, addressing severe class imbalance between safe driving and safety-critical collision modes.',
-            kr: '그림 3. 반복 학습 단계별 충돌 모드(Collision Mode) 데이터 분포. 정상 주행과 위험 충돌 모드 간의 극심한 클래스 불균형을 완화하는 과정을 보여줍니다.',
+            en: 'Fig. 3. (Left) Definition of the 12 vehicle collision modes (CM11–CM53) based on ego-vehicle impact zones. (Right) Dataset distribution across collision mode ground-truth categories and iterative training stages.',
+            kr: '그림 3. (좌) 자차 충돌 위치에 따른 12종 충돌 모드(CM11–CM53) 정의. (우) 반복 학습 단계별 충돌 모드 데이터 분포.',
           },
         },
         {
