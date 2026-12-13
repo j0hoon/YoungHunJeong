@@ -337,17 +337,12 @@ export default function App() {
 
               {/* Right Profile Photo + Links */}
               <div className="mx-auto flex w-full max-w-[225px] flex-col items-center">
-                <div className="mb-3 aspect-[4/5] w-full overflow-hidden rounded-xl border border-gray-200 bg-gray-50 dark:border-gray-800 dark:bg-gray-900">
+                <div className="mb-3.5 aspect-[4/5] w-full overflow-hidden rounded-xl border border-gray-200 bg-gray-50 dark:border-gray-800 dark:bg-gray-900">
                   <img
                     src={`${base}assets/profile.jpg`}
                     alt="Younghun Jeong"
                     className="h-full w-full object-cover object-top"
                   />
-                </div>
-                <div className="mb-3 text-center font-mono text-xs leading-relaxed text-gray-500 dark:text-gray-400">
-                  {PROFILE.captionOrg[lang]}
-                  <br />
-                  {PROFILE.location[lang]}
                 </div>
                 <div className="flex flex-wrap justify-center gap-1.5">
                   <a
