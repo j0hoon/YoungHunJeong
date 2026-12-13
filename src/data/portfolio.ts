@@ -516,21 +516,23 @@ export const CV_AWARDS: CvEntry[] = [
 export const CV_SKILLS: { category: BiText; items: string[] }[] = [
   {
     category: { en: 'Languages & Systems', kr: '언어 및 시스템' },
-    items: ['C / C++', 'Python', 'PyTorch', 'ROS / ROS 2', 'Linux', 'Git'],
+    items: ['C / C++', 'Python', 'MATLAB / Simulink', 'PyTorch', 'ROS / ROS 2', 'Linux', 'Git'],
   },
   {
     category: { en: 'Planning & Prediction', kr: '플래닝 및 예측' },
     items: [
       'Longitudinal Speed Planning',
       'Frenet Decision-Making',
-      'Kalman Filter / IMM',
+      'EKF / UKF',
       'Trajectory Prediction',
-      'Transformer / ACL',
+      'Transformer',
+      'Active Learning',
+      'Curriculum Learning',
     ],
   },
   {
     category: { en: 'Simulation & Verification', kr: '시뮬레이션 및 검증' },
-    items: ['MORAI', 'IPG CarMaker', 'Log-Replay Evaluation', 'MongoDB'],
+    items: ['MORAI', 'IPG CarMaker', 'MongoDB'],
   },
   {
     category: { en: 'Safety & Standards', kr: '안전 표준' },
