@@ -120,7 +120,7 @@ export const PROFILE = {
   linkedin: 'https://www.linkedin.com/in/younghun-jeong-61463b373/',
   a2zUrl: 'https://autoa2z.co.kr/',
   ajouUrl: 'https://www.ajou.ac.kr/',
-  location: { en: 'Suwon / Yongin, South Korea', kr: '경기도 수원 / 용인' },
+  location: { en: 'Yongin, Gyeonggi-do, South Korea', kr: '경기도 용인' },
   captionOrg: { en: 'Autonomous a2z', kr: '오토노머스에이투지' },
   position: {
     en: 'Autonomous Driving Planning Engineer, Autonomous a2z',
