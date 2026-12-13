@@ -221,19 +221,27 @@ export const PUBLICATIONS: Publication[] = [
           },
         },
         {
+          src: 'assets/figures/acl-scenario-catalog.png',
+          alt: 'Scenario-catalog based concrete scenario distribution',
+          caption: {
+            en: 'Fig. 2. Concrete scenario distribution across 14 accident-statistics-based traffic scenarios comparing scenario-catalog sampling against the full dataset.',
+            kr: '그림 2. 교통사고 통계 기반 14종 상세 시나리오 분포 (전체 데이터셋 대비 시나리오 카탈로그 기반 샘플링 비교).',
+          },
+        },
+        {
           src: 'assets/figures/acl-dataset-dist.png',
           alt: 'Collision Mode Dataset Distribution',
           caption: {
-            en: 'Fig. 2. Dataset distribution across collision mode ground-truth categories and iterative training stages, addressing severe class imbalance between safe driving and safety-critical collision modes.',
-            kr: '그림 2. 반복 학습 단계별 충돌 모드(Collision Mode) 데이터 분포. 정상 주행과 위험 충돌 모드 간의 극심한 클래스 불균형을 완화하는 과정을 보여줍니다.',
+            en: 'Fig. 3. Dataset distribution across collision mode ground-truth categories and iterative training stages, addressing severe class imbalance between safe driving and safety-critical collision modes.',
+            kr: '그림 3. 반복 학습 단계별 충돌 모드(Collision Mode) 데이터 분포. 정상 주행과 위험 충돌 모드 간의 극심한 클래스 불균형을 완화하는 과정을 보여줍니다.',
           },
         },
         {
           src: 'assets/figures/real-driving-bev.png',
           alt: 'Real-driving camera and Bird-eye view validation',
           caption: {
-            en: 'Fig. 3. Real-road validation example showing front/rear camera views and reconstructed Bird’s-Eye View (BEV) multi-vehicle trajectories for false positive event analysis.',
-            kr: '그림 3. 실도로 검증 사례: 전·후방 카메라 영상과 오판단 이벤트 분석을 위해 재구성한 Bird’s-Eye View(BEV) 다중 차량 궤적.',
+            en: 'Fig. 4. Real-road validation example showing front/rear camera views and reconstructed Bird’s-Eye View (BEV) multi-vehicle trajectories for false positive event analysis.',
+            kr: '그림 4. 실도로 검증 사례: 전·후방 카메라 영상과 오판단 이벤트 분석을 위해 재구성한 Bird’s-Eye View(BEV) 다중 차량 궤적.',
           },
         },
       ],
@@ -351,23 +359,6 @@ export const PUBLICATIONS: Publication[] = [
       ],
     },
   },
-  {
-    id: 'ms-thesis-2025',
-    badge: { en: 'M.S. Thesis', kr: '석사 학위논문' },
-    title:
-      'Active-Curriculum Learning for Vehicle Collision Prediction based on False Positive Event Analysis of Real-Driving Data',
-    authors: [{ name: 'Younghun Jeong', isMe: true }],
-    venue: {
-      en: 'Graduate School of Ajou University, Department of Data, Networks, and AI (AI Mobility Engineering), Aug. 2025. (Advisor: Prof. Bongsob Song)',
-      kr: '아주대학교 일반대학원 AI모빌리티공학과(D.N.A.+ 융합대학원), 2025년 8월. (지도교수: 송봉섭)',
-    },
-    summary: {
-      en: 'Systematically analyzes false positive events on real-road driving logs under ISO 21448 (SOTIF) perspectives and augments corner-case scenarios for iterative Active-Curriculum retraining.',
-      kr: '실도로 주행 로그의 오판단 이벤트를 ISO 21448(SOTIF) 관점에서 체계적으로 분석하고, 취약 시나리오 증강 및 반복적 능동-커리큘럼 재학습 체계를 정립한 석사 학위논문입니다.',
-    },
-    thumb: 'assets/figures/acl-dataset-dist.png',
-    thumbAlt: 'Dataset distribution across collision modes',
-  },
 ]
 
 export const PROJECTS: ProjectItem[] = [
@@ -424,10 +415,10 @@ export const PROJECTS: ProjectItem[] = [
         },
       },
       {
-        src: 'assets/figures/prediction-validation.png',
+        src: 'assets/figures/acl-class-balancing.png',
         caption: {
-          en: 'Quantitative & Qualitative Prediction Validation Pipeline',
-          kr: '정량·정성 예측 성능 검증 파이프라인',
+          en: 'Scenario-Catalog, Class-Balanced & Active Learning Dataset Balancing',
+          kr: '시나리오 카탈로그 · 클래스 균형 · 능동 학습 기반 데이터셋 균형화',
         },
       },
     ],
