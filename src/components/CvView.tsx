@@ -126,6 +126,21 @@ export function CvView({ lang, onOpenPreprint }: CvViewProps) {
               </tr>
               <tr className="align-top">
                 <td className="py-1.5 font-semibold text-gray-500 dark:text-gray-400">
+                  {b.scholar[lang]}
+                </td>
+                <td className="py-1.5">
+                  <a
+                    href={PROFILE.scholar}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-blue-600 hover:underline dark:text-blue-400"
+                  >
+                    scholar.google.com/citations?user=I_vg45UAAAAJ
+                  </a>
+                </td>
+              </tr>
+              <tr className="align-top">
+                <td className="py-1.5 font-semibold text-gray-500 dark:text-gray-400">
                   {b.linkedin[lang]}
                 </td>
                 <td className="py-1.5">

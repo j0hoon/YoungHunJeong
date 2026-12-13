@@ -107,6 +107,7 @@ export const UI_TEXT = {
       position: { en: 'Position', kr: '소속 / 직무' },
       email: { en: 'Email', kr: '이메일' },
       github: { en: 'GitHub', kr: 'GitHub' },
+      scholar: { en: 'Google Scholar', kr: 'Google Scholar' },
       linkedin: { en: 'LinkedIn', kr: 'LinkedIn' },
       location: { en: 'Location', kr: '지역' },
       languages: { en: 'Languages', kr: '언어' },
@@ -121,6 +122,7 @@ export const UI_TEXT = {
 export const PROFILE = {
   email: 'riverwind97@gmail.com',
   github: 'https://github.com/j0hoon',
+  scholar: 'https://scholar.google.com/citations?user=I_vg45UAAAAJ',
   linkedin: 'https://www.linkedin.com/in/younghun-jeong-61463b373/',
   a2zUrl: 'https://autoa2z.co.kr/',
   ajouUrl: 'https://www.ajou.ac.kr/',
