@@ -237,11 +237,11 @@ export const PUBLICATIONS: Publication[] = [
           },
         },
         {
-          src: 'assets/figures/real-driving-bev.png',
-          alt: 'Real-driving camera and Bird-eye view validation',
+          src: 'assets/figures/acl-class-balancing.png',
+          alt: 'Scenario-catalog, class-balanced, and active learning data distribution',
           caption: {
-            en: 'Fig. 4. Real-road validation example showing front/rear camera views and reconstructed Bird’s-Eye View (BEV) multi-vehicle trajectories for false positive event analysis.',
-            kr: '그림 4. 실도로 검증 사례: 전·후방 카메라 영상과 오판단 이벤트 분석을 위해 재구성한 Bird’s-Eye View(BEV) 다중 차량 궤적.',
+            en: 'Fig. 4. Comparison of training data distributions across scenario-catalog sampling, class-balanced sampling, and active learning over collision mode categories.',
+            kr: '그림 4. 충돌 모드별 시나리오 카탈로그 샘플링, 클래스 균형 샘플링 및 능동 학습 적용 시 학습 데이터 분포 비교.',
           },
         },
       ],
