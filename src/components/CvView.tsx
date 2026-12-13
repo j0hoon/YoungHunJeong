@@ -1,4 +1,4 @@
-import { Printer } from 'lucide-react'
+import { MapPin, Printer } from 'lucide-react'
 import {
   CV_AWARDS,
   CV_EDUCATION,
@@ -204,24 +204,32 @@ export function CvView({ lang, onOpenPreprint }: CvViewProps) {
             {CV_EDUCATION.map((entry, idx) => (
               <div
                 key={idx}
-                className="grid grid-cols-1 gap-3 py-4 first:pt-0 last:pb-0 sm:grid-cols-[140px_1fr]"
+                className="grid grid-cols-1 gap-3 py-4 first:pt-0 last:pb-0 sm:grid-cols-[145px_1fr]"
               >
-                <span className="h-fit rounded-md bg-blue-600 px-2.5 py-1 text-center font-mono text-xs font-semibold text-white dark:bg-blue-500">
-                  {entry.period[lang]}
-                </span>
+                <div className="flex flex-col items-start gap-1.5">
+                  <span className="inline-block w-full rounded-md bg-blue-600 px-2.5 py-1 text-center font-mono text-xs font-semibold text-white dark:bg-blue-500">
+                    {entry.period[lang]}
+                  </span>
+                  {entry.location && (
+                    <span className="inline-flex items-center gap-1 text-xs text-gray-500 dark:text-gray-400">
+                      <MapPin className="h-3 w-3 shrink-0 text-blue-600 dark:text-blue-400" />
+                      {entry.location[lang]}
+                    </span>
+                  )}
+                </div>
                 <div>
-                  <div className="font-semibold text-gray-900 dark:text-gray-100">
+                  <div className="font-semibold text-blue-600 dark:text-blue-400">
                     {entry.title[lang]}
                   </div>
-                  <div className="mb-2 text-sm text-gray-500 dark:text-gray-400">
+                  <div className="mt-0.5 text-sm font-medium text-gray-800 dark:text-gray-200">
                     {entry.org[lang]}
                   </div>
-                  {entry.bullets && (
-                    <ul className="list-disc space-y-1.5 pl-4 text-sm text-gray-700 dark:text-gray-300">
-                      {entry.bullets.map((bullet, i) => (
-                        <li key={i}>{bullet[lang]}</li>
+                  {entry.majorLines && (
+                    <div className="mt-1 space-y-0.5 text-sm italic text-gray-600 dark:text-gray-400">
+                      {entry.majorLines.map((line, i) => (
+                        <div key={i}>{line[lang]}</div>
                       ))}
-                    </ul>
+                    </div>
                   )}
                 </div>
               </div>

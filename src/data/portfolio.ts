@@ -48,8 +48,10 @@ export interface ProjectItem {
 
 export interface CvEntry {
   period: BiText
+  location?: BiText
   title: BiText
   org: BiText
+  majorLines?: BiText[]
   bullets?: BiText[]
 }
 
@@ -461,36 +463,44 @@ export const CV_WORK: CvEntry[] = [
 
 export const CV_EDUCATION: CvEntry[] = [
   {
-    period: { en: '2023.03 – 2025.08', kr: '2023.03 – 2025.08' },
+    period: { en: '2023.03 - 2025.08', kr: '2023.03 - 2025.08' },
+    location: { en: 'Suwon, South Korea', kr: '경기도 수원' },
     title: {
-      en: 'M.S. in Data, Networks, and AI (AI Mobility Engineering)',
-      kr: '아주대학교 일반대학원 AI모빌리티공학과 석사 (D.N.A.+ 융합대학원)',
+      en: 'M.S. (Advisor: Prof. Bongsob Song)',
+      kr: '석사 (지도교수: 송봉섭)',
     },
     org: {
-      en: 'Ajou University, Suwon, Korea · GPA 3.85 / 4.5 · Advisor: Prof. Bongsob Song',
-      kr: '아주대학교 (수원) · 평점 3.85 / 4.5 · 지도교수: 송봉섭',
+      en: 'Ajou University',
+      kr: '아주대학교 일반대학원',
     },
-    bullets: [
+    majorLines: [
       {
-        en: 'Thesis: Active-Curriculum Learning for Vehicle Collision Prediction based on False Positive Event Analysis of Real-Driving Data.',
-        kr: '학위논문: 실도로 주행 데이터에 대한 오판단 분석 기반 차량 간 충돌 예측 알고리즘에 대한 능동-커리큘럼 학습 연구.',
-      },
-      {
-        en: 'Hyundai Motor Company collaboration on real-time Transformer collision/trajectory prediction and sim-to-real SOTIF validation.',
-        kr: '현대자동차 산학협력: 실시간 트랜스포머 충돌·궤적 예측 모델 및 Sim-to-Real SOTIF 검증 체계 연구.',
+        en: 'Major: AI Mobility Engineering (Department of Data, Networks, and AI)',
+        kr: '전공: AI모빌리티공학 (D.N.A.+ 융합대학원)',
       },
     ],
   },
   {
-    period: { en: '2017.03 – 2023.02', kr: '2017.03 – 2023.02' },
+    period: { en: '2017.03 - 2023.02', kr: '2017.03 - 2023.02' },
+    location: { en: 'Suwon, South Korea', kr: '경기도 수원' },
     title: {
-      en: 'B.S. in Mechanical Engineering',
-      kr: '아주대학교 기계공학과 학사',
+      en: 'B.S.',
+      kr: '학사',
     },
     org: {
-      en: 'Ajou University, Suwon, Korea · GPA 3.53 / 4.5',
-      kr: '아주대학교 (수원) · 평점 3.53 / 4.5',
+      en: 'Ajou University',
+      kr: '아주대학교',
     },
+    majorLines: [
+      {
+        en: 'Major: Mechanical Engineering',
+        kr: '전공: 기계공학',
+      },
+      {
+        en: 'Minor: Automotive Software Convergence',
+        kr: '부전공: 자동차 SW융합',
+      },
+    ],
   },
 ]
 
